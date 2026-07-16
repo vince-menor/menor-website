@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <div class="title">My website</div>
+    <div class="menu">Menu:</div>
+
+    <nav>Home</nav>
+    <nav>Account</nav>
+    <nav>Other things</nav>
+
+    <div class="wit">What is this?</div>
+    <div>This is a website. A website containing nonsense and other stuff. Nothing to see here so thank you for your time.</div>
+
+    <img src="car.jpg" alt="Car">
+    <div>vroom</div>
+
+    <!-- Button -->
+    <button id="addTextBtn">click here for secret</button>
+
+    <!-- New text will appear here -->
+    <div id="textContainer"></div>
+
+    <div>footer:</div>
+    <div>copyright 2026 by Syd Vincent B. Menor - AX11</div>
+
+</body>
+</html>
